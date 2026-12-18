@@ -1,0 +1,29 @@
+name: foodscan_app
+description: "Aplicación para escanear productos y ver información nutricional"
+publish_to: 'none'
+version: 1.0.0+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # DEPENDENCIAS PRINCIPALES
+  http: ^1.2.2
+  mobile_scanner: ^6.0.2
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.3
+  image_picker: ^1.1.2
+  geolocator: ^13.0.2
+  provider: ^6.1.2  #  AQUÍ, dentro de dependencies
+  change_app_package_name: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
